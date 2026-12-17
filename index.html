@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Happy 19th Birthday, Rezky Arfiah Rahim 🤍</title>
+    <meta name="description" content="Kejutan ulang tahun ke-19 spesial untuk Rezky Arfiah Rahim dari Zaki." />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='48'%3E%F0%9F%A9%B7%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+    <div id="ambient-particles" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <header class="top-bar">
+        <button type="button" id="music-toggle-btn" class="pill-btn" aria-label="Putar atau jeda musik">
+          <span id="music-icon">🔇</span>
+          <span id="music-label">Putar</span>
+        </button>
+
+        <div id="heart-progress" class="heart-progress" aria-label="Progres kejutan"></div>
+
+        <button type="button" id="restart-btn" class="pill-btn" aria-label="Ulangi kejutan dari awal" title="Ulangi dari awal">
+          <span>↺</span>
+          <span class="hide-xs">Ulangi</span>
+        </button>
+      </header>
+
+      <main id="stage-root" class="stage-root"></main>
+
+      <footer class="app-footer">
+        Made with 🤍 by Zaki for Rezky Arfiah Rahim
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
